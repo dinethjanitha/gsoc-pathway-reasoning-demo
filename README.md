@@ -237,27 +237,6 @@ python scripts/build_index.py
 - [FAISS Documentation](https://github.com/facebookresearch/faiss)
 - [Sentence Transformers](https://www.sbert.net/)
 
-## 📄 License
-
-This project is part of the GSOC initiative. See the main project repository for license details.
-
-## 🤝 Contributing
-
-Found a bug? Want to improve the demo?
-1. Create a branch: `git checkout -b feature/your-feature`
-2. Commit changes: `git commit -m "Add feature"`
-3. Push: `git push origin feature/your-feature`
-4. Open a pull request
-
-## 📧 Support
-
-For issues or questions:
-- Check the troubleshooting section above
-- Review the code comments in `src/` for implementation details
-- Consult Reactome and OpenRouter documentation
-
----
-
 **Ready to explore biological pathways with AI?** 🧬
 
 Run `streamlit run app.py` and start asking questions!
