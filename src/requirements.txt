@@ -1,0 +1,10 @@
+streamlit
+requests
+python-dotenv
+sentence-transformers
+faiss-cpu
+networkx
+pandas
+numpy
+openai
+tqdm
