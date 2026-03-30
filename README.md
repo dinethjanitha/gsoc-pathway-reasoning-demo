@@ -23,7 +23,7 @@ This demo showcases:
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/dinethjanitha/gsoc-pathway-reasoning-demo.git
    cd pathwayReasoning/gsoc
    ```
 
